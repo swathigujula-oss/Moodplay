@@ -96,6 +96,17 @@ MoodPlay was developed as a beginner-level Python project to explore application
 
 **Note:** MoodPlay is a recreational companion and is not intended to provide medical or mental-health diagnosis or treatment. Backend records are currently stored temporarily in memory and reset when the backend restarts.
 
+## 📸 Application Screenshots
+
+### Welcome Page
+![MoodPlay Welcome](welcome_ss.png)
+
+### Mood Selection
+![Mood Selection](activities_ss.png)
+
+### Progress Dashboard
+![Progress Dashboard](progress_ss.png)
+
 ---
 
 ⭐ If you find this project interesting, feel free to explore the repository!
